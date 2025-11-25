@@ -30,6 +30,6 @@ The project involves detailed financial modeling, calculation of core Key Perfor
 
 
 
- ![Image Alt](image_url)
+ ![Image Alt](https://github.com/AnupamBanerjee28/Financial-Health-Analysis-2017-2024-/blob/2c9d1a93f4fcbd0eb307c608255cef5f21cef35d/Screenshot%201.png)
 
 
